@@ -83,13 +83,20 @@
     width: 36px;
     height: 36px;
     border-radius: 11px;
-    background: linear-gradient(145deg, #2B7DE9, #5BA3F5);
+    background: var(--navy);
     display: grid;
     place-items: center;
-    color: white;
+    overflow: hidden;
     box-shadow: 0 6px 16px rgba(43,125,233,0.3);
+    flex: 0 0 36px;
   }
-  .brand-mark svg { width: 19px; height: 19px; }
+  .brand-mark img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 22%;
+    transform: scale(1.65);
+  }
   .navlinks {
     display: flex;
     gap: 28px;
@@ -759,10 +766,7 @@
   <div class="wrap nav">
     <a class="brand" href="#inicio">
       <span class="brand-mark">
-        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2">
-          <path d="M3 15c2-5 7-7 13-4 6-3 11-1 13 4-2 6-7 8-13 5-6 3-11 1-13-5Z"/>
-          <path d="M16 11v10"/>
-        </svg>
+        <img src="assets/logo-nossa-otica.jpg" alt="Símbolo da Nossa Ótica">
       </span>
       Nossa Ótica
     </a>
@@ -793,7 +797,7 @@
         </div>
       </div>
       <div class="hero-visual reveal reveal-delay-2">
-        <img class="hero-photo" src="assets/transformacao-01.webp" alt="Transformação com óculos da Nossa Ótica">
+        <img class="hero-photo" src="assets/look-01.webp" alt="Transformação com óculos da Nossa Ótica">
         <div class="floating-card">
           <strong>Seu estilo.</strong>
           Seu jeito de enxergar.
@@ -871,20 +875,20 @@
     <div class="wrap">
       <div class="section-head reveal">
         <div class="kicker">Veja a diferença no rosto</div>
-        <h2>Como é × Como fica.</h2>
+        <h2>Como é × como fica.</h2>
         <p>Inspire-se com os modelos e veja como uma armação pode transformar o visual.</p>
       </div>
       <div class="transform-grid">
         <article class="transform-card reveal reveal-delay-1">
-          <img src="assets/transformacao-01.webp" alt="Modelo aviador">
+          <img src="assets/look-01.webp" alt="Modelo aviador">
           <div class="caption">Modelo aviador <span>Como é × como fica</span></div>
         </article>
         <article class="transform-card reveal reveal-delay-2">
-          <img src="assets/transformacao-02.webp" alt="Modelo tartaruga">
+          <img src="assets/look-02.webp" alt="Modelo tartaruga">
           <div class="caption">Modelo tartaruga <span>Como é × como fica</span></div>
         </article>
         <article class="transform-card reveal reveal-delay-3">
-          <img src="assets/transformacao-03.webp" alt="Modelo preto">
+          <img src="assets/look-03.webp" alt="Modelo preto">
           <div class="caption">Modelo preto <span>Como é × como fica</span></div>
         </article>
       </div>
@@ -954,11 +958,11 @@
         <p>Um pouco do universo de armações, estilos e novidades da Nossa Ótica.</p>
       </div>
       <div class="gallery">
-        <button class="gallery-item reveal"><img src="assets/feed-01.webp" alt="Foto 1"></button>
-        <button class="gallery-item reveal reveal-delay-1"><img src="assets/feed-02.webp" alt="Foto 2"></button>
-        <button class="gallery-item reveal reveal-delay-2"><img src="assets/feed-03.webp" alt="Foto 3"></button>
-        <button class="gallery-item reveal reveal-delay-3"><img src="assets/feed-04.webp" alt="Foto 4"></button>
-        <button class="gallery-item reveal reveal-delay-4"><img src="assets/feed-05.webp" alt="Foto 5"></button>
+        <button class="gallery-item reveal"><img src="assets/look-01.webp" alt="Foto 1"></button>
+        <button class="gallery-item reveal reveal-delay-1"><img src="assets/look-02.webp" alt="Foto 2"></button>
+        <button class="gallery-item reveal reveal-delay-2"><img src="assets/look-03.webp" alt="Foto 3"></button>
+        <button class="gallery-item reveal reveal-delay-3"><img src="assets/look-04.webp" alt="Foto 4"></button>
+        <button class="gallery-item reveal reveal-delay-4"><img src="assets/look-05.webp" alt="Foto 5"></button>
       </div>
     </div>
   </section>
@@ -971,7 +975,7 @@
           <h2>Veja a Nossa Ótica em movimento.</h2>
           <p class="lead">Um conteúdo para aproximar você da nossa loja e dos nossos modelos.</p>
         </div>
-        <video class="video-frame" controls playsinline preload="metadata" poster="assets/transformacao-01.webp">
+        <video class="video-frame" controls playsinline preload="metadata" poster="assets/look-01.webp">
           <source src="assets/apresentacao.mp4" type="video/mp4">
           Seu navegador não consegue reproduzir este vídeo.
         </video>
