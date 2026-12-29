@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#0B1524">
 <meta name="description" content="Nossa Ótica — A ótica de todos! Exame de vista e óculos no mesmo lugar.">
 <title>Nossa Ótica | A ótica de todos!</title>
+<link rel="icon" type="image/png" href="favicon-nossa-otica.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -685,6 +686,13 @@
   }
   .wa-float svg { width: 27px; height: 27px; }
 
+  /* Instagram float */
+  .ig-float {
+    bottom: 92px;
+    background: radial-gradient(circle at 28% 105%, #ffdc80 0%, #f77737 26%, #e1306c 49%, #833ab4 75%, #405de6 100%);
+    box-shadow: 0 10px 28px rgba(193,53,132,0.38);
+  }
+
   /* Lightbox */
   .lightbox {
     position: fixed;
@@ -757,6 +765,7 @@
     .contact-box { padding: 26px; }
     .footer-inner { flex-direction: column; align-items: flex-start; gap: 6px; }
     .wa-float { width: 52px; height: 52px; right: 14px; bottom: 14px; }
+    .ig-float { bottom: 78px; }
   }
 </style>
 </head>
@@ -1039,6 +1048,14 @@
     <div>© <span id="year"></span> Nossa Ótica</div>
   </div>
 </footer>
+
+<a class="wa-float ig-float" href="https://www.instagram.com/nossaotica1/" target="_blank" rel="noopener noreferrer" aria-label="Visitar a Nossa Ótica no Instagram">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="3" y="3" width="18" height="18" rx="5"/>
+    <circle cx="12" cy="12" r="4"/>
+    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+  </svg>
+</a>
 
 <a class="wa-float" href="#" data-whatsapp aria-label="Conversar pelo WhatsApp">
   <svg viewBox="0 0 32 32" fill="currentColor">
